@@ -1,12 +1,13 @@
-# Server Configuration - THIS IS CRITICAL for Railway!
+# Server Configuration
 server.port=${PORT:8080}
+server.address=0.0.0.0
 
-# MongoDB Connection (your existing URI)
-spring.data.mongodb.uri=${MONGODB_URI:mongodb+srv://leelanandanparitala33_db_user:VsWl3FlaQfn6hwH1@notification-cluster.qg060vr.mongodb.net/notification_engine?retryWrites=true&w=majority}
+# MongoDB Connection
+spring.data.mongodb.uri=${MONGODB_URI}
 
 # Groq AI Configuration
 spring.ai.openai.base-url=https://api.groq.com/openai
-spring.ai.openai.api-key=${GROQ_API_KEY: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}
+spring.ai.openai.api-key=${GROQ_API_KEY}
 spring.ai.openai.chat.options.model=llama-3.3-70b-versatile
 spring.ai.openai.chat.options.temperature=0.1
 
