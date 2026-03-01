@@ -34,3 +34,7 @@ build/
 
 # Logs
 *.log
+
+# Environment files
+application.properties
+*.example
